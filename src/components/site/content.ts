@@ -1,7 +1,7 @@
 export const CONTACT = {
   telegram: "@Ren55555512",
   telegramUrl: "https://t.me/Ren55555512",
-  discord: "mori_02951",
+  discord: "ren_02951",
   discordUrl: "https://discord.com/app",
 } as const;
 
